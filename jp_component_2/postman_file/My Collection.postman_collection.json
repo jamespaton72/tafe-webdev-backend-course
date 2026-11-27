@@ -1,0 +1,79 @@
+{
+  "info": {
+    "_postman_id": "e79aa7f2-160b-4147-87d6-1c38b9b569de",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59425891",
+    "_collection_link": "https://go.postman.co/collection/59425891-e79aa7f2-160b-4147-87d6-1c38b9b569de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Courses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/courses",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "courses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Course by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/course/6b0908dc144c217654342d91",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "course",
+            "6b0908dc144c217654342d91"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create a New Course",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"NNN\",\r\n    \"short_desc\": \"A short course in NNN\",\r\n    \"full_desc\": \"NNN for you and your whole family. Lots of fun for everyone\",\r\n    \"instructor\": \"John Smith\",\r\n    \"category\": \"N\",\r\n    \"hrs_to_complete\": 500,\r\n    \"modules\": [\"Na\", \"Nb\", \"Nc\"]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/courses",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "courses"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
